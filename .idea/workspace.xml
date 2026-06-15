@@ -4,15 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="524bcd66-f17b-405e-9571-906d2aca50f3" name="Changes" comment="1st version">
-      <change afterPath="$PROJECT_DIR$/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/home.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/register.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/Shaun Website Project.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Shaun Website Project.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="524bcd66-f17b-405e-9571-906d2aca50f3" name="Changes" comment="2nd version">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/home.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,6 +61,11 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\S2502438\OneDrive - Notre Dame Catholic Sixth Form College\T-Level Course\Shaun Website Project\templates" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="Shaun Website Project" type="Python.FlaskServer">
       <module name="Shaun Website Project" />
@@ -99,7 +99,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1781510870198</updated>
-      <workItem from="1781510871282" duration="2715000" />
+      <workItem from="1781510871282" duration="4760000" />
     </task>
     <task id="LOCAL-00001" summary="1st version">
       <option name="closed" value="true" />
@@ -109,7 +109,15 @@
       <option name="project" value="LOCAL" />
       <updated>1781511238159</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="2nd version">
+      <option name="closed" value="true" />
+      <created>1781514533570</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1781514533570</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -117,9 +125,10 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="1st version" />
-    <option name="LAST_COMMIT_MESSAGE" value="1st version" />
+    <MESSAGE value="2nd version" />
+    <option name="LAST_COMMIT_MESSAGE" value="2nd version" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Shaun_Website_Project$Shaun_Website_Project.coverage" NAME="Shaun Website Project Coverage Results" MODIFIED="1781512935306" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/Shaun_Website_Project$Shaun_Website_Project.coverage" NAME="Shaun Website Project Coverage Results" MODIFIED="1781516353277" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
