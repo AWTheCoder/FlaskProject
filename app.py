@@ -20,3 +20,5 @@ def register_page():  # put application's code here
 
 if __name__ == '__main__':
     app.run()
+
+#comment test
